@@ -486,11 +486,11 @@ suite
 				);
 				test
 				(
-					'Should have all 12 entities in the entity list',
+					'Should have all 13 entities in the entity list',
 					function()
 					{
 						Expect(_RetoldDataService.entityList).to.be.an('array');
-						Expect(_RetoldDataService.entityList.length).to.equal(12);
+						Expect(_RetoldDataService.entityList.length).to.equal(13);
 						Expect(_RetoldDataService.entityList).to.include('User');
 						Expect(_RetoldDataService.entityList).to.include('Book');
 						Expect(_RetoldDataService.entityList).to.include('BookAuthorJoin');
@@ -503,11 +503,12 @@ suite
 						Expect(_RetoldDataService.entityList).to.include('BookStoreEmployee');
 						Expect(_RetoldDataService.entityList).to.include('BookStoreSale');
 						Expect(_RetoldDataService.entityList).to.include('BookStoreSaleItem');
+						Expect(_RetoldDataService.entityList).to.include('BookStoreCatalogJoin');
 					}
 				);
 				test
 				(
-					'Should have created DAL objects for all 12 entities',
+					'Should have created DAL objects for all 13 entities',
 					function()
 					{
 						Expect(_Fable.DAL).to.be.an('object');
@@ -523,11 +524,12 @@ suite
 						Expect(_Fable.DAL.BookStoreEmployee).to.be.an('object');
 						Expect(_Fable.DAL.BookStoreSale).to.be.an('object');
 						Expect(_Fable.DAL.BookStoreSaleItem).to.be.an('object');
+						Expect(_Fable.DAL.BookStoreCatalogJoin).to.be.an('object');
 					}
 				);
 				test
 				(
-					'Should have created MeadowEndpoints for all 12 entities',
+					'Should have created MeadowEndpoints for all 13 entities',
 					function()
 					{
 						Expect(_Fable.MeadowEndpoints).to.be.an('object');
@@ -543,6 +545,7 @@ suite
 						Expect(_Fable.MeadowEndpoints.BookStoreEmployee).to.be.an('object');
 						Expect(_Fable.MeadowEndpoints.BookStoreSale).to.be.an('object');
 						Expect(_Fable.MeadowEndpoints.BookStoreSaleItem).to.be.an('object');
+						Expect(_Fable.MeadowEndpoints.BookStoreCatalogJoin).to.be.an('object');
 					}
 				);
 				test
